@@ -1,36 +1,47 @@
-# Bank Management System (JDBC)
+# 🏦 Bank Management System (Java + JDBC + MySQL)
 
-## Overview
+## 📌 Overview
 
-A console-based Bank Management System developed using Java, JDBC, and MySQL.
+This project is an upgraded version of my Core Java Bank Management System.
 
-This project is an upgraded version of my Core Java Bank Management System, where data persistence has been migrated from HashMap to MySQL using JDBC.
+Initially, customer data was stored in Java HashMaps, which caused data loss whenever the application was closed.
 
-## Technologies
+To solve this, I migrated the project to MySQL using JDBC, enabling persistent data storage and real database operations.
+
+---
+
+## 🚀 Technologies Used
 
 - Java
 - JDBC
 - MySQL
 - Eclipse IDE
+- Git & GitHub
 
-## Features
+---
+
+## ✨ Features
 
 - Register Customer
-- View Customers
+- View All Customers
 - Search Customer
 - Deposit Money
 - Withdraw Money
-- Transfer Money (Transaction)
+- Transfer Money (Using Transactions)
 - Update Customer
 - Delete Customer
 
-## JDBC Concepts Used
+---
 
+## 📚 JDBC Concepts Implemented
+
+- JDBC Architecture
 - DriverManager
 - Connection
 - PreparedStatement
 - ResultSet
-- Transactions
+- CRUD Operations
+- Transactions (Commit & Rollback)
 - Batch Processing
 - DatabaseMetaData
 - ResultSetMetaData
@@ -38,10 +49,39 @@ This project is an upgraded version of my Core Java Bank Management System, wher
 - Updatable ResultSet
 - CallableStatement
 
-## Database
+---
 
-Import SQL/bankdb.sql before running the project.
+## 📂 Project Structure
 
-## Author
+```
+src
+ └── com.bank
+      ├── dao
+      ├── model
+      ├── service
+      ├── util
+      ├── view
+      └── main
+```
 
-Poorna Chandu
+---
+
+## 🛠 Database Setup
+
+Run:
+
+```
+SQL/bankdb.sql
+```
+
+Then update your database credentials in:
+
+```
+DBUtil.java
+```
+
+---
+
+## 👨‍💻 Author
+
+**Poorna Chandu**
